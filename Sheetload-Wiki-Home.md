@@ -1,0 +1,1 @@
+Sheetload is a handy CLI-tool that allows non-coders to ingest Google Spreadsheets directly into their databases with control over data types, renaming, basic data sanitisation etc.
